@@ -1,1 +1,37 @@
+/* New Color Palette:
+* (Text):      #DCB7B7      (text, contrast with dark)
+* (Primary):   #711212      
+* (Secondary): #CA8787      (canvas background)
+* (Accent):    #240707
+*/
 
+.bg-info {
+    background-color: #CA8787 !important; /* Light green for secondary backgrounds */
+}
+
+.navbar-light .navbar-brand, .navbar-light .navbar-nav .nav-link {
+    color: #711212;            /* Dark green for brand name & nav links for visibility */
+}
+
+.btn-info {
+    color: #DCB7B7;            /* Lightest shade for text on info button for contrast */
+    background-color: #CA8787; /* Light green for button background */
+    border-color: #711212;     /* Dark green for button border */
+}
+
+.btn-primary {
+    color: #DCB7B7;            /* Lightest shade for text */
+    font-size: 150%;
+    background-color: #711212; /* Dark green for primary button background */
+    border-color: #240707;     /* Reddish-brown for border to use as accent */
+    border-width: thick;
+}
+
+body {
+    background-color: #DCB7B7; /* Lightest shade for body background to follow the 60% rule */
+}
+
+.navbar-brand{
+    font-family: 'Caveat', cursive; /*change the font name for what you have*/
+    font-size: 2.25rem;
+}
